@@ -1,1 +1,1 @@
-# Case_Study_4
+This case study demonstrates Python file handling by reading, analyzing, and filtering log data from a file. It also covers searching within files and using file pointer operations like `seek()` for navigation.
